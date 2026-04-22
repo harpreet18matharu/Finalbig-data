@@ -1,0 +1,16 @@
+cityfrom,cityto,distanceKM
+Toronto,London,80000
+Toronto,Paris,90000
+Paris,Newcastle,399
+Paris,London,300
+Toronto,Moscow,12000
+New York,London,9000
+Paris,New York,11000
+Amsterdam,Paris,200
+Amsterdam,New York,11000
+Dussledorf,Moscow,1000
+Kyiv,Moscow,500
+London,Moscow,1500
+Paris,Dussledorf,1200
+Newcastle,Dussledorf,2500
+New York,Dussledorf,13000
